@@ -14,7 +14,9 @@ O que dá aos moradores controle sobre espaço pessoal?
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2389/actions).
 
